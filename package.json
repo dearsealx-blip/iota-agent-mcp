@@ -1,0 +1,35 @@
+{
+  "name": "iota-agent-mcp",
+  "version": "1.0.0",
+  "description": "MCP Server for IOTA blockchain — wallet, query, CLI, Move dev tools for AI agents",
+  "main": "dist/index.js",
+  "bin": {
+    "iota-mcp": "dist/index.js"
+  },
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "ts-node --esm src/index.ts"
+  },
+  "keywords": [
+    "iota",
+    "mcp",
+    "model-context-protocol",
+    "blockchain",
+    "ai",
+    "claude",
+    "cursor",
+    "agent"
+  ],
+  "author": "dearsealx-blip",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "zod": "^3.22.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.19.35",
+    "typescript": "^5.9.3"
+  }
+}
